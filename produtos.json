@@ -1,0 +1,138 @@
+[
+  {
+    "id": "sofa-retratil-01",
+    "nome": "Sofá Retrátil 3 Lugares",
+    "marca": "Estofados Comfort",
+    "preco_medio": 2800.00,
+    "imagem_capa": "assets/imagens/sofa.jpg",
+    "descricao_curta": "Sofá retrátil e reclinável, ideal para a sala de estar. Conforto e estilo para os momentos em família.",
+    "detalhes": {
+      "descricao_completa": "Sofá com mecanismo retrátil e reclinável individualmente em cada assento. Estrutura em madeira de reflorestamento com molas ensacadas para maior durabilidade e conforto. Espuma D33 de alta densidade.",
+      "medidas": "2,10m (L) × 0,95m (P) × 1,00m (A)",
+      "cores_preferidas": "Preferimos cinza chumbo, bege ou off-white. Evitar tons escuros.",
+      "observacoes": "Tecido suede ou veludo. Evitar couro sintético.",
+      "endereco_entrega": "Nos consultar antes de comprar — assim combinamos a entrega 😊",
+      "link_loja": "",
+      "imagens_extras": []
+    }
+  },
+  {
+    "id": "mesa-jantar-01",
+    "nome": "Mesa de Jantar 6 Lugares",
+    "marca": "Madeiramóveis",
+    "preco_medio": 1950.00,
+    "imagem_capa": "assets/imagens/mesa-jantar.jpg",
+    "descricao_curta": "Mesa de jantar para 6 pessoas em madeira maciça. Perfeita para reunir a família e os amigos.",
+    "detalhes": {
+      "descricao_completa": "Mesa de jantar retangular em madeira maciça de reflorestamento com acabamento laqueado. Resistente a manchas e de fácil limpeza. Acompanha 6 cadeiras estofadas.",
+      "medidas": "1,60m (L) × 0,90m (P) × 0,76m (A)",
+      "cores_preferidas": "Madeira natural (carvalho, freijó) ou laqueada branca/off-white.",
+      "observacoes": "Preferimos mesa com tampo de madeira — não vidro.",
+      "endereco_entrega": "Nos consultar antes de comprar — assim combinamos a entrega 😊",
+      "link_loja": "",
+      "imagens_extras": []
+    }
+  },
+  {
+    "id": "cama-casal-01",
+    "nome": "Cama Casal com Cabeceira",
+    "marca": "MoveisDoLar",
+    "preco_medio": 1600.00,
+    "imagem_capa": "assets/imagens/cama-casal.jpg",
+    "descricao_curta": "Cama casal box com cabeceira estofada. Estrutura robusta e design clean para o quarto do casal.",
+    "detalhes": {
+      "descricao_completa": "Cama casal padrão (1,38m) com caixa baú e cabeceira estofada em tecido suede. Estrutura em MDF de alta resistência com pés em metal. O baú permite armazenamento de roupas de cama extra.",
+      "medidas": "1,38m (L) × 1,88m (C) × 1,10m (A — cabeceira)",
+      "cores_preferidas": "Cabeceira em cinza, bege ou off-white. Estrutura branca ou amadeirada clara.",
+      "observacoes": "Preferimos com baú (espaço de armazenamento abaixo). Muito importante!",
+      "endereco_entrega": "Nos consultar antes de comprar — assim combinamos a entrega 😊",
+      "link_loja": "",
+      "imagens_extras": []
+    }
+  },
+  {
+    "id": "armario-cozinha-01",
+    "nome": "Armário de Cozinha Completo",
+    "marca": "Cozinhas Ideais",
+    "preco_medio": 3500.00,
+    "imagem_capa": "assets/imagens/armario-cozinha.jpg",
+    "descricao_curta": "Conjunto de armários de cozinha com módulos aéreos e balcão. Organização e praticidade no dia a dia.",
+    "detalhes": {
+      "descricao_completa": "Conjunto de armários de cozinha com módulos aéreos e balcão. Material MDP revestido com acabamento BP. Dobradiças com amortecimento silencioso e corrediças telescópicas.",
+      "medidas": "A combinar conforme o espaço disponível",
+      "cores_preferidas": "Branco, off-white ou amadeirado claro. Sem cores chamativas.",
+      "observacoes": "Preferimos com tampo em granito ou silestone. Nos consultar antes de comprar para verificar o espaço disponível.",
+      "endereco_entrega": "Nos consultar antes de comprar — assim combinamos a entrega 😊",
+      "link_loja": "",
+      "imagens_extras": []
+    }
+  },
+  {
+    "id": "rack-tv-01",
+    "nome": "Rack para TV com Painel",
+    "marca": "Movesa",
+    "preco_medio": 1200.00,
+    "imagem_capa": "assets/imagens/rack-tv.jpg",
+    "descricao_curta": "Rack moderno com painel para TV até 65 polegadas. Design contemporâneo para a sala de estar.",
+    "detalhes": {
+      "descricao_completa": "Rack com painel ripado para TV de até 65\". Com nichos e gavetas para organização. Estrutura em MDF com acabamento BP fosco e pés em metal.",
+      "medidas": "2,00m (L) × 0,45m (P) × 1,80m (A — com painel)",
+      "cores_preferidas": "Off-white com ripado em carvalho ou nogueira. Sem cores escuras.",
+      "observacoes": "Painel ripado é essencial. Se vier com iluminação de LED embutida, ainda melhor! 💡",
+      "endereco_entrega": "Nos consultar antes de comprar — assim combinamos a entrega 😊",
+      "link_loja": "",
+      "imagens_extras": []
+    }
+  },
+  {
+    "id": "colchao-casal-01",
+    "nome": "Colchão Casal Molas Ensacadas",
+    "marca": "Ortobom",
+    "preco_medio": 2200.00,
+    "imagem_capa": "assets/imagens/colchao.jpg",
+    "descricao_curta": "Colchão casal de molas ensacadas com espuma viscoelástica. Noites de sono perfeitas para o casal.",
+    "detalhes": {
+      "descricao_completa": "Colchão com tecnologia de molas ensacadas independentes e camada de espuma viscoelástica (memory foam). Indicado para quem busca conforto e qualidade de sono.",
+      "medidas": "1,38m (L) × 1,88m (C) × 0,28m (A)",
+      "cores_preferidas": "Sem preferência de cor (produto padrão).",
+      "observacoes": "Preferimos firmeza médio-firme. Marcas confiáveis: Ortobom, Castor ou Herval.",
+      "endereco_entrega": "Nos consultar antes de comprar — assim combinamos a entrega 😊",
+      "link_loja": "",
+      "imagens_extras": []
+    }
+  },
+  {
+    "id": "guarda-roupa-01",
+    "nome": "Guarda-Roupa Casal 6 Portas",
+    "marca": "Politorno",
+    "preco_medio": 2100.00,
+    "imagem_capa": "assets/imagens/guarda-roupa.jpg",
+    "descricao_curta": "Guarda-roupa casal com 6 portas, espelho e gavetas. Amplo espaço de armazenamento para o casal.",
+    "detalhes": {
+      "descricao_completa": "Guarda-roupa com 6 portas de correr, espelho central, 4 gavetas e cabideiro longo e curto. Estrutura em MDP com pintura UV resistente a riscos.",
+      "medidas": "2,72m (L) × 0,53m (P) × 2,10m (A)",
+      "cores_preferidas": "Branco ou off-white. Espelho incluso é indispensável.",
+      "observacoes": "Deve ter cabideiro longo suficiente para vestidos e casacos. Gavetas são essenciais.",
+      "endereco_entrega": "Nos consultar antes de comprar — assim combinamos a entrega 😊",
+      "link_loja": "",
+      "imagens_extras": []
+    }
+  },
+  {
+    "id": "mesa-escritorio-01",
+    "nome": "Mesa de Escritório Home Office",
+    "marca": "Tramontina",
+    "preco_medio": 890.00,
+    "imagem_capa": "assets/imagens/mesa-escritorio.jpg",
+    "descricao_curta": "Mesa para home office com gavetas e passagem para fios. Ideal para trabalhar em casa com conforto.",
+    "detalhes": {
+      "descricao_completa": "Mesa para escritório doméstico com 2 gavetas, passagem para fios e tampo resistente. Estrutura em MDF revestido em BP com pés em aço.",
+      "medidas": "1,40m (L) × 0,65m (P) × 0,76m (A)",
+      "cores_preferidas": "Branco, off-white ou amadeirado claro. Combinar com a decoração.",
+      "observacoes": "Passagem para cabos é essencial. Mesa para o Paulo trabalhar em casa.",
+      "endereco_entrega": "Nos consultar antes de comprar — assim combinamos a entrega 😊",
+      "link_loja": "",
+      "imagens_extras": []
+    }
+  }
+]

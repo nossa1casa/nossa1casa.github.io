@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nossa Casa 🏡 | Lista de Presentes</title>
+  <meta name="description" content="Lista de presentes de Paulo e Mariana para a nova casa!">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-content">
+        <div class="header-logo">
+          <span class="logo-icon">🏡</span>
+          <div>
+            <h1 class="logo-title">Nossa Casa</h1>
+            <p class="logo-subtitle">Paulo & Mariana</p>
+          </div>
+        </div>
+        <div class="header-greeting" id="headerGreeting"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO / SEARCH ===== -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+
+        <div id="userWelcomeMsg" class="user-welcome" style="display:none">
+          <p class="welcome-text">
+            ✨ <span id="welcomeName"></span>, de novo, obrigado por estar aqui! Boas Compras!! 😊
+          </p>
+        </div>
+
+        <div class="search-wrapper">
+          <div class="search-box">
+            <i class="bi bi-search search-icon"></i>
+            <input type="text" id="searchInput" class="search-input"
+                   placeholder="Buscar móveis, marcas...">
+            <button class="search-clear" id="searchClear" style="display:none"
+                    aria-label="Limpar busca">
+              <i class="bi bi-x-lg"></i>
+            </button>
+          </div>
+        </div>
+
+        <p class="results-info" id="resultsInfo"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS GRID ===== -->
+  <main class="main-content">
+    <div class="container">
+      <div class="row g-4" id="productsGrid">
+        <!-- Cards injetados por JS -->
+      </div>
+      <div id="emptyState" class="empty-state" style="display:none">
+        <i class="bi bi-search"></i>
+        <p>Nenhum item encontrado para "<span id="searchTerm"></span>"</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container text-center">
+      <p>Feito com ❤️ por Paulo & Mariana &nbsp;•&nbsp; Nossa Casa 2025</p>
+    </div>
+  </footer>
+
+
+  <!-- ================================================================== -->
+  <!-- MODAL: BOAS-VINDAS                                                  -->
+  <!-- ================================================================== -->
+  <div class="modal-overlay" id="welcomeOverlay" style="display:none">
+    <div class="custom-modal welcome-modal">
+      <div class="modal-decoration">🏠</div>
+      <h2 class="modal-title">Seja bem-vindo(a)!</h2>
+      <p class="modal-subtitle">
+        Antes de começar, nos diga seu nome para personalizarmos sua experiência 😊
+      </p>
+
+      <div class="form-group-custom">
+        <label class="form-label-custom" for="inputNome">Nome</label>
+        <input type="text" id="inputNome" class="input-custom"
+               placeholder="Seu primeiro nome" autocomplete="given-name">
+      </div>
+      <div class="form-group-custom">
+        <label class="form-label-custom" for="inputSobrenome">Sobrenome</label>
+        <input type="text" id="inputSobrenome" class="input-custom"
+               placeholder="Seu sobrenome" autocomplete="family-name">
+      </div>
+
+      <p class="input-error" id="welcomeError" style="display:none">
+        Por favor, preencha nome e sobrenome 😊
+      </p>
+
+      <button class="btn-primary-custom" id="btnWelcomeConfirm">
+        Continuar →
+      </button>
+    </div>
+  </div>
+
+
+  <!-- ================================================================== -->
+  <!-- MODAL: AGRADECIMENTO                                                -->
+  <!-- ================================================================== -->
+  <div class="modal-overlay" id="thanksOverlay" style="display:none">
+    <div class="custom-modal thanks-modal">
+      <div class="modal-decoration thanks-anim">🎉</div>
+      <h2 class="modal-title">Que alegria!</h2>
+      <div class="thanks-message">
+        <p>
+          Nós, <strong>Paulo e Mariana</strong>, te agradecemos muito por estar aqui!
+        </p>
+        <p class="thanks-highlight">
+          Boas Compras e aguarde o convite do churrasco! 🥩🍖
+        </p>
+      </div>
+      <button class="btn-primary-custom" id="btnThanksOk">
+        OK, vamos lá! 🛒
+      </button>
+    </div>
+  </div>
+
+
+  <!-- ================================================================== -->
+  <!-- MODAL: ESCOLHER ITEM                                                -->
+  <!-- ================================================================== -->
+  <div class="modal-overlay" id="chooseOverlay" style="display:none">
+    <div class="custom-modal choose-modal">
+      <button class="modal-close" id="btnChooseClose" aria-label="Fechar">
+        <i class="bi bi-x-lg"></i>
+      </button>
+
+      <div class="modal-decoration">🎁</div>
+      <h2 class="modal-title" id="chooseItemTitle">Ótima escolha!</h2>
+      <p class="choose-item-name" id="chooseItemSubtitle"></p>
+      <p class="modal-subtitle">
+        Deseja adicionar alguém que também está dando este presente?
+      </p>
+
+      <div class="form-group-custom">
+        <label class="form-label-custom" for="inputAcompanhante">
+          Nome completo do acompanhante
+          <span class="optional-tag">(opcional)</span>
+        </label>
+        <input type="text" id="inputAcompanhante" class="input-custom"
+               placeholder="Ex: Maria da Silva">
+      </div>
+
+      <div class="notice-box">
+        <i class="bi bi-info-circle"></i>
+        <span>
+          Caso mude de ideia sobre a escolha, informe o Paulo ou a Mariana
+          para que possam retornar o item à lista para que outra boa alma
+          possa os presentear. 💛
+        </span>
+      </div>
+
+      <button class="btn-primary-custom" id="btnChooseConfirm">
+        Tudo certo! 🎉
+      </button>
+    </div>
+  </div>
+
+
+  <!-- ================================================================== -->
+  <!-- MODAL: DETALHES                                                     -->
+  <!-- ================================================================== -->
+  <div class="modal-overlay" id="detailsOverlay" style="display:none">
+    <div class="custom-modal details-modal">
+      <button class="modal-close" id="btnDetailsClose" aria-label="Fechar">
+        <i class="bi bi-x-lg"></i>
+      </button>
+      <div id="detailsContent">
+        <!-- Preenchido por JS -->
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- App (ES Module) -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
